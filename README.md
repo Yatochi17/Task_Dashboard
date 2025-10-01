@@ -136,7 +136,7 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 - GitHub: [@Yatochi17]((https://github.com/Yatochi17))
-- LinkedIn: [Muhamad Aqil Danial (Bin) Shahnizam](https://www.linkedin.com/in/muhamad-aqil-danial-shahnizam-5a138820b/)
+- LinkedIn: [Muhamad Aqil Danial Bin Shahnizam](https://www.linkedin.com/in/muhamad-aqil-danial-shahnizam-5a138820b/)
 
 ## ⭐ Show Your Support
 
